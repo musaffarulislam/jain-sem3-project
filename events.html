@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Name - Events</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="d-flex flex-column min-vh-100">
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+            <div class="container">
+                <a class="navbar-brand text-primary fw-bold" href="index.html">
+                    <img src="assets/ABC-Collage-Logo.png" alt="College Logo" height="60" class="d-inline-block align-text-top">
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto align-items-center">
+                        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                        <li class="nav-item"><a class="nav-link active fw-bold text-primary" href="events.html">Events</a></li>
+                        <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+                        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                        <li class="nav-item">
+                            <button id="theme-toggle" aria-label="Toggle Dark Mode">
+                                <i class="fas fa-moon"></i>
+                            </button>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container my-5">
+        <div class="text-center mb-5 animate-on-scroll">
+             <h2 class="section-title text-center pb-2 mb-4 border-bottom border-primary d-inline-block">Upcoming Events</h2>
+        </div>
+
+        <!-- Event Filter -->
+        <div class="text-center mb-5 animate-on-scroll">
+            <button class="filter-btn active btn btn-outline-primary rounded-pill me-2 px-4" data-filter="all">All</button>
+            <button class="filter-btn btn btn-outline-primary rounded-pill me-2 px-4" data-filter="academic">Academic</button>
+            <button class="filter-btn btn btn-outline-primary rounded-pill me-2 px-4" data-filter="cultural">Cultural</button>
+            <button class="filter-btn btn btn-outline-primary rounded-pill me-2 px-4" data-filter="social">Social</button>
+            <button class="filter-btn btn btn-outline-primary rounded-pill px-4" data-filter="sports">Sports</button>
+        </div>
+        
+        <div class="row row-cols-1 row-cols-md-2 row-cols-lg-2 g-4">
+            <div class="col event-item" data-category="academic">
+                <div class="card border-0 shadow-sm h-100 animate-on-scroll">
+                    <img src="assets/event-1.jpg" class="card-img-top" alt="Tech Symposium">
+                    <div class="card-body">
+                        <div class="text-primary fw-bold mb-2">March 15, 2025</div>
+                        <h3 class="card-title h4">Annual Tech Symposium</h3>
+                        <p class="card-text text-muted">Join us for a day of innovation and technology showcasing student projects and guest speakers.</p>
+                        <a href="#" class="btn btn-outline-primary btn-sm">Read More</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col event-item" data-category="cultural">
+                <div class="card border-0 shadow-sm h-100 animate-on-scroll">
+                    <img src="assets/event-2.jpg" class="card-img-top" alt="Cultural Fest">
+                    <div class="card-body">
+                        <div class="text-primary fw-bold mb-2">April 05, 2025</div>
+                        <h3 class="card-title h4">Spring Cultural Fest</h3>
+                        <p class="card-text text-muted">Celebrate the diversity of our campus with music, dance, and food from around the world.</p>
+                        <a href="#" class="btn btn-outline-primary btn-sm">Read More</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col event-item" data-category="social">
+                <div class="card border-0 shadow-sm h-100 animate-on-scroll">
+                    <img src="assets/event-3.jpg" class="card-img-top" alt="Alumni Meet">
+                    <div class="card-body">
+                        <div class="text-primary fw-bold mb-2">May 20, 2025</div>
+                        <h3 class="card-title h4">Alumni Reunion</h3>
+                        <p class="card-text text-muted">Reconnect with old friends and network with fellow graduates at our annual alumni gala.</p>
+                        <a href="#" class="btn btn-outline-primary btn-sm">Read More</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col event-item" data-category="sports">
+                <div class="card border-0 shadow-sm h-100 animate-on-scroll">
+                    <img src="assets/event-4.jpg" class="card-img-top" alt="Sports Day">
+                    <div class="card-body">
+                        <div class="text-primary fw-bold mb-2">June 10, 2025</div>
+                        <h3 class="card-title h4">Annual Sports Meet</h3>
+                        <p class="card-text text-muted">Witness athletic excellence as students compete in track, field, and team sports.</p>
+                        <a href="#" class="btn btn-outline-primary btn-sm">Read More</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-dark text-white py-4 mt-auto">
+        <div class="container text-center">
+            <p class="mb-0">&copy; Jain University</p>
+            <small class="text-white-50">Musaffarul Islam</small>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
